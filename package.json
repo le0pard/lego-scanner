@@ -14,7 +14,7 @@
     "format": "oxfmt"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.164",
+    "@iconify-json/lucide": "^1.2.165",
     "@iconify-json/mdi": "^1.2.3",
     "@iconify/tailwind4": "^1.2.3",
     "@rexa-developer/tiks": "^0.3.0",
@@ -28,8 +28,8 @@
     "classnames": "^2.5.1",
     "comlink": "^4.4.2",
     "dexie": "^4.4.7",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "svelte": "^5.60.2",
     "svelte-check": "^4.7.9",
     "tailwindcss": "^4.3.5",
