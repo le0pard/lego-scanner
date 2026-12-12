@@ -17,7 +17,7 @@ export const load = async () => {
     const yearDiff = (b.releaseYear || 0) - (a.releaseYear || 0);
     if (yearDiff !== 0) return yearDiff;
 
-    return a.displayName.localeCompare(b.displayName);
+    return -a.displayName.localeCompare(b.displayName);
   });
 
   return {
