@@ -1,7 +1,7 @@
 {
   "series": "series-30",
   "displayName": "Series 30",
-  "releaseYear": 2026,
+  "releaseYear": 2027,
   "minifigures": [
     {
       "slug": "s30_cyber_samurai",
@@ -13,18 +13,18 @@
       ]
     },
     {
-      "slug": "s30_flower_elf",
-      "name": "Flower Elf",
-      "imagePath": "/assets/minifigures/series-30/flower-elf.jpg",
+      "slug": "s30_spring_elf",
+      "name": "Spring Elf",
+      "imagePath": "/assets/minifigures/series-30/spring-elf.jpg",
       "identifiers": [
         { "code": "6652345", "factory": "S", "year": "6" },
         { "code": "6652392", "factory": "R", "year": "6" }
       ]
     },
     {
-      "slug": "s30_knight",
-      "name": "Knight",
-      "imagePath": "/assets/minifigures/series-30/knight.jpg",
+      "slug": "s30_champion_knight",
+      "name": "Champion Knight",
+      "imagePath": "/assets/minifigures/series-30/champion-knight.jpg",
       "identifiers": [
         { "code": "6652346", "factory": "S", "year": "6" },
         { "code": "6652393", "factory": "R", "year": "6" }
@@ -40,27 +40,27 @@
       ]
     },
     {
-      "slug": "s30_gondolier",
-      "name": "Gondolier",
-      "imagePath": "/assets/minifigures/series-30/gondolier.jpg",
+      "slug": "s30_gondola_fan",
+      "name": "Gondola Fan",
+      "imagePath": "/assets/minifigures/series-30/gondola-fan.jpg",
       "identifiers": [
         { "code": "6652348", "factory": "S", "year": "6" },
         { "code": "6652395", "factory": "R", "year": "6" }
       ]
     },
     {
-      "slug": "s30_bear_costume_fan",
-      "name": "Bear Costume Fan",
-      "imagePath": "/assets/minifigures/series-30/bear-costume-fan.jpg",
+      "slug": "s30_teddy_bear_fan",
+      "name": "Teddy Bear Fan",
+      "imagePath": "/assets/minifigures/series-30/teddy-bear-fan.jpg",
       "identifiers": [
         { "code": "6652349", "factory": "S", "year": "6" },
         { "code": "6652396", "factory": "R", "year": "6" }
       ]
     },
     {
-      "slug": "s30_crab_kaiju",
-      "name": "Crab Kaiju",
-      "imagePath": "/assets/minifigures/series-30/crab-kaiju.jpg",
+      "slug": "s30_kaiju_crab_monster",
+      "name": "Kaiju Crab Monster",
+      "imagePath": "/assets/minifigures/series-30/kaiju-crab-monster.jpg",
       "identifiers": [
         { "code": "6652350", "factory": "S", "year": "6" },
         { "code": "6652397", "factory": "R", "year": "6" }
@@ -76,9 +76,9 @@
       ]
     },
     {
-      "slug": "s30_game_show_host",
-      "name": "Game Show Host",
-      "imagePath": "/assets/minifigures/series-30/game-show-host.jpg",
+      "slug": "s30_gameshow_host",
+      "name": "Gameshow Host",
+      "imagePath": "/assets/minifigures/series-30/gameshow-host.jpg",
       "identifiers": [
         { "code": "6652352", "factory": "S", "year": "6" },
         { "code": "6652399", "factory": "R", "year": "6" }
@@ -94,18 +94,18 @@
       ]
     },
     {
-      "slug": "s30_squirrel_defender",
-      "name": "Squirrel Defender",
-      "imagePath": "/assets/minifigures/series-30/squirrel-defender.jpg",
+      "slug": "s30_treehouse_defender",
+      "name": "Treehouse Defender",
+      "imagePath": "/assets/minifigures/series-30/treehouse-defender.jpg",
       "identifiers": [
         { "code": "6652354", "factory": "S", "year": "6" },
         { "code": "6652401", "factory": "R", "year": "6" }
       ]
     },
     {
-      "slug": "s30_dog_trainer",
-      "name": "Dog Trainer",
-      "imagePath": "/assets/minifigures/series-30/dog-trainer.jpg",
+      "slug": "s30_dog_agility_trainer",
+      "name": "Dog Agility Trainer",
+      "imagePath": "/assets/minifigures/series-30/dog-agility-trainer.jpg",
       "identifiers": [
         { "code": "6652355", "factory": "S", "year": "6" },
         { "code": "6652402", "factory": "R", "year": "6" }
