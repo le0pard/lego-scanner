@@ -24,6 +24,8 @@
       {@const optImg = getOptimizedImage(series.coverImage)}
       <a
         href={resolve(`catalog/${series.slug}`)}
+        target="_blank"
+        rel="noopener noreferrer"
         class="flex items-center gap-4 rounded-2xl border border-border bg-card-bg p-4 shadow-sm transition-colors hover:border-primary active:scale-[0.98]"
       >
         <div
