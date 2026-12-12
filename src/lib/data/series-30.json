@@ -9,7 +9,7 @@
       "imagePath": "/assets/minifigures/series-30/cyber-samurai.jpg",
       "identifiers": [
         { "code": "6652344", "factory": "S", "year": "6" },
-        { "code": "6652391", "factory": "S", "year": "6" }
+        { "code": "6652391", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -18,7 +18,7 @@
       "imagePath": "/assets/minifigures/series-30/flower-elf.jpg",
       "identifiers": [
         { "code": "6652345", "factory": "S", "year": "6" },
-        { "code": "6652392", "factory": "S", "year": "6" }
+        { "code": "6652392", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -27,7 +27,7 @@
       "imagePath": "/assets/minifigures/series-30/knight.jpg",
       "identifiers": [
         { "code": "6652346", "factory": "S", "year": "6" },
-        { "code": "6652393", "factory": "S", "year": "6" }
+        { "code": "6652393", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -36,7 +36,7 @@
       "imagePath": "/assets/minifigures/series-30/neo-drifter.jpg",
       "identifiers": [
         { "code": "6652347", "factory": "S", "year": "6" },
-        { "code": "6652394", "factory": "S", "year": "6" }
+        { "code": "6652394", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -45,7 +45,7 @@
       "imagePath": "/assets/minifigures/series-30/gondolier.jpg",
       "identifiers": [
         { "code": "6652348", "factory": "S", "year": "6" },
-        { "code": "6652395", "factory": "S", "year": "6" }
+        { "code": "6652395", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -54,7 +54,7 @@
       "imagePath": "/assets/minifigures/series-30/bear-costume-fan.jpg",
       "identifiers": [
         { "code": "6652349", "factory": "S", "year": "6" },
-        { "code": "6652396", "factory": "S", "year": "6" }
+        { "code": "6652396", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -63,7 +63,7 @@
       "imagePath": "/assets/minifigures/series-30/crab-kaiju.jpg",
       "identifiers": [
         { "code": "6652350", "factory": "S", "year": "6" },
-        { "code": "6652397", "factory": "S", "year": "6" }
+        { "code": "6652397", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -72,7 +72,7 @@
       "imagePath": "/assets/minifigures/series-30/florist.jpg",
       "identifiers": [
         { "code": "6652351", "factory": "S", "year": "6" },
-        { "code": "6652398", "factory": "S", "year": "6" }
+        { "code": "6652398", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -81,7 +81,7 @@
       "imagePath": "/assets/minifigures/series-30/game-show-host.jpg",
       "identifiers": [
         { "code": "6652352", "factory": "S", "year": "6" },
-        { "code": "6652399", "factory": "S", "year": "6" }
+        { "code": "6652399", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -90,7 +90,7 @@
       "imagePath": "/assets/minifigures/series-30/spa-customer.jpg",
       "identifiers": [
         { "code": "6652353", "factory": "S", "year": "6" },
-        { "code": "6652400", "factory": "S", "year": "6" }
+        { "code": "6652400", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -99,7 +99,7 @@
       "imagePath": "/assets/minifigures/series-30/squirrel-defender.jpg",
       "identifiers": [
         { "code": "6652354", "factory": "S", "year": "6" },
-        { "code": "6652401", "factory": "S", "year": "6" }
+        { "code": "6652401", "factory": "R", "year": "6" }
       ]
     },
     {
@@ -108,7 +108,7 @@
       "imagePath": "/assets/minifigures/series-30/dog-trainer.jpg",
       "identifiers": [
         { "code": "6652355", "factory": "S", "year": "6" },
-        { "code": "6652402", "factory": "S", "year": "6" }
+        { "code": "6652402", "factory": "R", "year": "6" }
       ]
     }
   ]
