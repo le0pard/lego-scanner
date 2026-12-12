@@ -1,0 +1,103 @@
+{
+  "series": "series-30",
+  "displayName": "Series 30",
+  "releaseYear": 2026,
+  "minifigures": [
+    {
+      "slug": "s30_cyber_samurai",
+      "name": "Cyber Samurai",
+      "imagePath": "/assets/minifigures/series-30/cyber-samurai.jpg",
+      "identifiers": [
+        { "code": "6652344", "factory": "S", "year": "6" }
+      ]
+    },
+    {
+      "slug": "s30_flower_elf",
+      "name": "Flower Elf",
+      "imagePath": "/assets/minifigures/series-30/flower-elf.jpg",
+      "identifiers": [
+        { "code": "6652345", "factory": "S", "year": "6" }
+      ]
+    },
+    {
+      "slug": "s30_knight",
+      "name": "Knight",
+      "imagePath": "/assets/minifigures/series-30/knight.jpg",
+      "identifiers": [
+        { "code": "6652346", "factory": "S", "year": "6" }
+      ]
+    },
+        {
+      "slug": "s30_neo_drifter",
+      "name": "Neo Drifter",
+      "imagePath": "/assets/minifigures/series-30/neo-drifter.jpg",
+      "identifiers": [
+        { "code": "6652347", "factory": "S", "year": "6" }
+      ]
+    },
+    {
+      "slug": "s30_gondolier",
+      "name": "Gondolier",
+      "imagePath": "/assets/minifigures/series-30/gondolier.jpg",
+      "identifiers": [
+        { "code": "6652348", "factory": "S", "year": "6" }
+      ]
+    },
+    {
+      "slug": "s30_bear_costume_fan",
+      "name": "Bear Costume Fan",
+      "imagePath": "/assets/minifigures/series-30/bear-costume-fan.jpg",
+      "identifiers": [
+        { "code": "6652349", "factory": "S", "year": "6" }
+      ]
+    },
+    {
+      "slug": "s30_crab_kaiju",
+      "name": "Crab Kaiju",
+      "imagePath": "/assets/minifigures/series-30/crab-kaiju.jpg",
+      "identifiers": [
+        { "code": "6652350", "factory": "S", "year": "6" }
+      ]
+    },
+     {
+      "slug": "s30_florist",
+      "name": "Florist",
+      "imagePath": "/assets/minifigures/series-30/florist.jpg",
+      "identifiers": [
+        { "code": "6652351", "factory": "S", "year": "6" }
+      ]
+    },
+    {
+      "slug": "s30_game_show_host",
+      "name": "Game Show Host",
+      "imagePath": "/assets/minifigures/series-30/game-show-host.jpg",
+      "identifiers": [
+        { "code": "6652352", "factory": "S", "year": "6" }
+      ]
+    },
+    {
+      "slug": "s30_spa_customer",
+      "name": "Spa Customer",
+      "imagePath": "/assets/minifigures/series-30/spa-customer.jpg",
+      "identifiers": [
+        { "code": "6652353", "factory": "S", "year": "6" }
+      ]
+    },
+    {
+      "slug": "s30_squirrel_defender",
+      "name": "Squirrel Defender",
+      "imagePath": "/assets/minifigures/series-30/squirrel-defender.jpg",
+      "identifiers": [
+        { "code": "6652354", "factory": "S", "year": "6" }
+      ]
+    },
+    {
+      "slug": "s30_dog_trainer",
+      "name": "Dog Trainer",
+      "imagePath": "/assets/minifigures/series-30/dog-trainer.jpg",
+      "identifiers": [
+        { "code": "6652355", "factory": "S", "year": "6" }
+      ]
+    }
+  ]
+}
