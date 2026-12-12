@@ -27,7 +27,7 @@
       >
         <i class="iconify size-5 lucide--arrow-left"></i>
       </a>
-      <div class="flex gap-3">
+      <div class="flex items-center gap-3">
         <h2 class="flex justify-center text-2xl font-black tracking-tight text-text-main">
           {seriesName}
         </h2>
