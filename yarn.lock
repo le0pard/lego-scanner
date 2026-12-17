@@ -52,12 +52,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify-json/lucide@npm:^1.2.165":
-  version: 1.2.165
-  resolution: "@iconify-json/lucide@npm:1.2.165"
+"@iconify-json/lucide@npm:^1.2.166":
+  version: 1.2.166
+  resolution: "@iconify-json/lucide@npm:1.2.166"
   dependencies:
     "@iconify/types": "npm:*"
-  checksum: 10c0/c0589345ee6d466cf58dd58f5da53059543aa61aad38d40727f32ea18344d6a2c5954a1123a77e48ad6fb10a7b7cf148526ba01f175b52f46c57632c5c02d47b
+  checksum: 10c0/7c59c33b6c08a753e8c578150c048fc104eb6a1ede6865b6a17ae8c50e948cfdd2099050aab34b427a85fb4da52c27d2feec765442606ea495fe7c9f031cb14f
   languageName: node
   linkType: hard
 
@@ -929,10 +929,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/load-config@npm:^0.2.3":
-  version: 0.2.3
-  resolution: "@sveltejs/load-config@npm:0.2.3"
-  checksum: 10c0/39d4f1045fd1a862e59317e76033d6c9212eb693df28b2beaf6b89d376eebab362bc9ba595fb71d357b998199ce879bc7d7f916c36f572b36a0894b2a5e1d1da
+"@sveltejs/load-config@npm:^0.2.4":
+  version: 0.2.4
+  resolution: "@sveltejs/load-config@npm:0.2.4"
+  checksum: 10c0/8b98c921cfde24a1d651233d55ecf88681e58e8410d5678ef0f2c53ee665552d0cfb6e66ce11f5f11eaf38b0a63f9bd39d53e1de73f094ae3e63e0eac2987812
   languageName: node
   linkType: hard
 
@@ -1133,7 +1133,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/emscripten@npm:^1.41.6":
+"@types/emscripten@npm:>=1.39.11":
   version: 1.41.6
   resolution: "@types/emscripten@npm:1.41.6"
   checksum: 10c0/b51a730b6cb2848ac5e3f0536707bf656b6887be21f20e96b01e74a59ed52319dd0942f49b1072b1ca6d38df19e2d633f540df54d6ba1f7216be14af7373a41f
@@ -1147,12 +1147,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^26.6.11":
-  version: 26.6.11
-  resolution: "@types/node@npm:26.6.11"
+"@types/node@npm:^26.6.12":
+  version: 26.6.12
+  resolution: "@types/node@npm:26.6.12"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10c0/9771f1140557ee98f65de05fdc50a4da8d0e602bbbedf206b41f679f95fb52c9a39d854ad813dc3e4f1fb9a4c22f1b4d324607eb299670c515d3ab093701e815
+  checksum: 10c0/b14bf7f9c70115e5fb5d908e59546ec1573a3f04b3df49d49f35e1f439871361e52f585c7e4cb1c4d49e4246aa06f6909bce2570b63803eee13ccfa555786d31
   languageName: node
   linkType: hard
 
@@ -1508,7 +1508,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "lego-scanner@workspace:."
   dependencies:
-    "@iconify-json/lucide": "npm:^1.2.165"
+    "@iconify-json/lucide": "npm:^1.2.166"
     "@iconify-json/mdi": "npm:^1.2.3"
     "@iconify/tailwind4": "npm:^1.2.3"
     "@rexa-developer/tiks": "npm:^0.3.0"
@@ -1518,18 +1518,18 @@ __metadata:
     "@sveltejs/vite-plugin-svelte": "npm:^7.3.3"
     "@tailwindcss/typography": "npm:^0.5.20"
     "@tailwindcss/vite": "npm:^4.3.5"
-    "@types/node": "npm:^26.6.11"
+    "@types/node": "npm:^26.6.12"
     classnames: "npm:^2.5.1"
     comlink: "npm:^4.4.2"
     dexie: "npm:^4.4.7"
     oxfmt: "npm:^0.82.0"
     oxlint: "npm:^1.97.0"
-    svelte: "npm:^5.60.2"
-    svelte-check: "npm:^4.7.9"
+    svelte: "npm:^5.61.0"
+    svelte-check: "npm:^4.8.0"
     tailwindcss: "npm:^4.3.5"
     typescript: "npm:^6.0.3"
     vite: "npm:^8.4.2"
-    zxing-wasm: "npm:^3.1.8"
+    zxing-wasm: "npm:^3.1.9"
   languageName: unknown
   linkType: soft
 
@@ -2221,28 +2221,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte-check@npm:^4.7.9":
-  version: 4.7.9
-  resolution: "svelte-check@npm:4.7.9"
+"svelte-check@npm:^4.8.0":
+  version: 4.8.0
+  resolution: "svelte-check@npm:4.8.0"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.25"
-    "@sveltejs/load-config": "npm:^0.2.3"
+    "@sveltejs/load-config": "npm:^0.2.4"
     chokidar: "npm:^4.0.1"
     fdir: "npm:^6.2.0"
     picocolors: "npm:^1.0.0"
     sade: "npm:^1.7.4"
   peerDependencies:
     svelte: ^4.0.0 || ^5.0.0
-    typescript: ^5.0.0 || ^6.0.0
+    typescript: ^5.0.0 || ^6.0.0 || ^7.1.0
   bin:
     svelte-check: bin/svelte-check
-  checksum: 10c0/1ec9da72f8dbd1dc375e6f91c35560f62e5888e62d6417fc1c2dd67dad16b1729c54932368414ae5802fb6c9f9e2df733b061b14fc85b86cad3b35ef4f0e7aaf
+  checksum: 10c0/9941bc2c7f2413178660d3ba061242f086a0e8e72054f0f3132b493b19d106bd1547a72c64fd0931ca50d643029c45da51a2868704f56303f6beb7d2f3334595
   languageName: node
   linkType: hard
 
-"svelte@npm:^5.60.2":
-  version: 5.60.2
-  resolution: "svelte@npm:5.60.2"
+"svelte@npm:^5.61.0":
+  version: 5.61.0
+  resolution: "svelte@npm:5.61.0"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -2259,7 +2259,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10c0/61133a9f30ee92f5fe498e19c924d35a5be675bde718be596712c2f1dec6aa5ad8f86b8cf57b0433a1189c9418d616c001afa2c027cfd70308fb4f9b87a11c9d
+  checksum: 10c0/3fc36bcecf3bac21e8b2d89841409105a3c22431ec224adaaec37496d53dc854a2f1d2435a1a80c0a96dcf877e600c0f7bd5ef0d200970e4a10c14b666a7b59f
   languageName: node
   linkType: hard
 
@@ -2496,13 +2496,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zxing-wasm@npm:^3.1.8":
-  version: 3.1.8
-  resolution: "zxing-wasm@npm:3.1.8"
+"zxing-wasm@npm:^3.1.9":
+  version: 3.1.9
+  resolution: "zxing-wasm@npm:3.1.9"
   dependencies:
-    "@types/emscripten": "npm:^1.41.6"
+    "@types/emscripten": "npm:>=1.39.11"
   peerDependencies:
-    "@types/emscripten": ">=1.39.6"
-  checksum: 10c0/762e5a264d36c7678b49a8980d71e8492ec597f22ea301fd78e66d4bc15269cfbbc89db718d751aed4505212783d8e97beb7870448ea2f84ec59d00822892f0c
+    "@types/emscripten": ">=1.39.11"
+  checksum: 10c0/6a8093785a2385d127945e7fcb69e60dc68ecccd0552e67b073777f55afe9de4e283ef51357d8c67cc672f1e369af8019ff69be5573997d0fae7082d8acecfcf
   languageName: node
   linkType: hard
