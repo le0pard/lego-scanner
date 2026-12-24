@@ -57,15 +57,14 @@
 
   <div class="grid grid-cols-2 gap-4 landscape:grid-cols-4">
     {#each figures as fig, index (index)}
-      {@const optImg = getOptimizedImage(fig.imagePath)}
-      {@const isOwned = collectionState.isCollected(fig.slug)}
+      {const optImg = $derived(getOptimizedImage(fig.imagePath))}
+      {const isOwned = $derived(collectionState.isCollected(fig.slug))}
 
       <div
-        class="flex flex-col rounded-2xl border p-4 shadow-sm transition-all duration-300"
-        class:border-success-border={isOwned}
-        class:bg-success-bg={isOwned}
-        class:border-border={!isOwned}
-        class:bg-card-bg={!isOwned}
+        class={[
+          'flex flex-col rounded-2xl border p-4 shadow-sm transition-all duration-300',
+          isOwned ? 'border-success-border bg-success-bg' : 'border-border bg-card-bg'
+        ]}
       >
         <div
           class="image-box relative mb-4 aspect-4/5 w-full rounded-xl border border-border/50 bg-app-bg"

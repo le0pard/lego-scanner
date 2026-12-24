@@ -23,7 +23,9 @@
 
   <div class="flex flex-col gap-10">
     {#each groupedCollections as group (group.slug)}
-      {@const ownedFigures = group.figures.filter((fig) => collectionState.isCollected(fig.slug))}
+      {const ownedFigures = $derived(
+        group.figures.filter((fig) => collectionState.isCollected(fig.slug))
+      )}
 
       {#if ownedFigures.length > 0}
         <section class="flex flex-col gap-4">
@@ -39,7 +41,7 @@
 
           <div class="grid grid-cols-2 gap-4 landscape:grid-cols-4">
             {#each ownedFigures as fig (fig.slug)}
-              {@const optImg = getOptimizedImage(fig.imagePath)}
+              {const optImg = $derived(getOptimizedImage(fig.imagePath))}
               <div class="flex flex-col rounded-2xl border border-border bg-card-bg p-4 shadow-sm">
                 <div
                   class="image-box relative mb-4 aspect-4/5 w-full rounded-xl border border-border/50 bg-app-bg"

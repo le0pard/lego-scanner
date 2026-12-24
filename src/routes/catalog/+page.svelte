@@ -21,7 +21,7 @@
 
   <div class="grid grid-cols-1 gap-4 landscape:grid-cols-2">
     {#each seriesList as series (series.slug)}
-      {@const optImg = getOptimizedImage(series.coverImage)}
+      {const optImg = $derived(getOptimizedImage(series.coverImage))}
       <a
         href={resolve(`catalog/${series.slug}`)}
         class="flex items-center gap-4 rounded-2xl border border-border bg-card-bg p-4 shadow-sm transition-colors hover:border-primary active:scale-[0.98]"
