@@ -24,10 +24,10 @@
     <div class="flex flex-col gap-0.5">
       <h3 class="text-base font-bold text-text-main">Series Compatibility Notice</h3>
       <p class="text-sm leading-relaxed text-text-muted sm:text-sm">
-        Data Matrix internal tracking codes are exclusively available on <strong
-          >LEGO Collectible Minifigures Series 25 and newer</strong
-        >. Earlier retail package configurations (Series 1 through 24) utilize historical box prints
-        and require traditional manual identification protocols.
+        Data Matrix internal tracking codes are exclusively available on <strong>
+          LEGO Collectible Minifigures Series 25 and newer
+        </strong>. Earlier retail package configurations (Series 1 through 24) utilize historical
+        box prints and require traditional manual identification protocols.
       </p>
     </div>
   </section>
@@ -55,9 +55,9 @@
       </h3>
       <p>
         Look at the bottom flap of a blind Lego Minifigure mystery box. You will see a traditional
-        linear barcode and a tiny square pixelated code next to it (known as a <strong
-          >Data Matrix</strong
-        > code).
+        linear barcode and a tiny square pixelated code next to it (known as a <strong>
+          Data Matrix
+        </strong> code).
       </p>
     </section>
 

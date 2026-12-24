@@ -78,9 +78,9 @@
         <p class="font-bold text-text-main">Your collection is empty</p>
         <p class="mt-1 text-sm">Scan boxes or browse the catalog to add figures.</p>
 
-        <a href={resolve('catalog')} class="mt-4 text-sm font-bold text-primary hover:underline"
-          >Browse Catalog</a
-        >
+        <a href={resolve('catalog')} class="mt-4 text-sm font-bold text-primary hover:underline">
+          Browse Catalog
+        </a>
       </div>
     {/if}
   </div>
