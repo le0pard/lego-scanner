@@ -225,9 +225,8 @@
         >
           <p class="text-xs leading-relaxed text-text-muted">
             Reviewing step-by-step filter modifications. The Morphological Close stage bridges line
-            gaps on code models like batch series <span class="font-mono font-bold text-text-main">
-              444R5
-            </span>.
+            gaps on code models like batch series
+            <span class="font-mono font-bold text-text-main">444R5</span>.
           </p>
 
           <div class="grid grid-cols-2 gap-2">

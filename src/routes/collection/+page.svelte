@@ -72,7 +72,11 @@
     {/each}
 
     <!-- Empty State Fallback -->
-    {#if groupedCollections.every((g) => g.figures.filter( (f) => collectionState.isCollected(f.slug) ).length === 0)}
+    {#if
+      groupedCollections.every(
+        (g) => g.figures.filter((f) => collectionState.isCollected(f.slug)).length === 0
+      )
+    }
       <div
         class="flex flex-col items-center justify-center rounded-2xl border border-dashed border-border py-12 text-center text-text-muted"
       >

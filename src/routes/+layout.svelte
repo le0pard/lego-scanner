@@ -108,11 +108,11 @@
 </script>
 
 <svelte:head>
-  <title
-    >{[page.data.title ? `${page.data.title} |` : null, 'L-Scan: LEGO Minifigure Online Scanner']
+  <title>
+    {[page.data.title ? `${page.data.title} |` : null, 'L-Scan: LEGO Minifigure Online Scanner']
       .filter(Boolean)
-      .join(' ')}</title
-  >
+      .join(' ')}
+  </title>
   <link rel="canonical" href={`${page.url.origin}${page.url.pathname}`} />
 </svelte:head>
 

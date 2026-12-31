@@ -198,9 +198,7 @@
             {/if}
           </h2>
           {#if legoData?.code}
-            <p class="text-sm font-medium text-text-muted">
-              Code: {legoData?.code}
-            </p>
+            <p class="text-sm font-medium text-text-muted">Code: {legoData?.code}</p>
           {/if}
         </div>
 

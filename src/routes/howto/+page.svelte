@@ -24,10 +24,10 @@
     <div class="flex flex-col gap-0.5">
       <h3 class="text-base font-bold text-text-main">Series Compatibility Notice</h3>
       <p class="text-sm leading-relaxed text-text-muted sm:text-sm">
-        Data Matrix internal tracking codes are exclusively available on <strong>
-          LEGO Collectible Minifigures Series 25 and newer
-        </strong>. Earlier retail package configurations (Series 1 through 24) utilize historical
-        box prints and require traditional manual identification protocols.
+        Data Matrix internal tracking codes are exclusively available on
+        <strong>LEGO Collectible Minifigures Series 25 and newer</strong>. Earlier retail package
+        configurations (Series 1 through 24) utilize historical box prints and require traditional
+        manual identification protocols.
       </p>
     </div>
   </section>
@@ -55,9 +55,8 @@
       </h3>
       <p>
         Look at the bottom flap of a blind Lego Minifigure mystery box. You will see a traditional
-        linear barcode and a tiny square pixelated code next to it (known as a <strong>
-          Data Matrix
-        </strong> code).
+        linear barcode and a tiny square pixelated code next to it (known as a
+        <strong>Data Matrix</strong> code).
       </p>
     </section>
 
@@ -68,12 +67,12 @@
       <p>Switch between your preferred scanning surfaces using the tabs in the interface:</p>
       <ul class="mt-1 flex list-disc flex-col gap-1 pl-5">
         <li>
-          <strong>Camera:</strong> Grants peripheral access to your device camera to line up physical
-          boxes in real time for automatic rapid detection.
+          <strong>Camera:</strong> Grants peripheral access to your device camera to line up
+          physical boxes in real time for automatic rapid detection.
         </li>
         <li>
-          <strong>Upload:</strong> Perfect for dragging-and-dropping photo prints, pasting raw clipboard
-          capture buffers, or selecting file attachments.
+          <strong>Upload:</strong> Perfect for dragging-and-dropping photo prints, pasting raw
+          clipboard capture buffers, or selecting file attachments.
         </li>
       </ul>
     </section>
@@ -101,13 +100,13 @@
       <ul class="flex list-disc flex-col gap-2 pl-5">
         <li>
           <strong>Resolve Glare:</strong> Shiny plastic film reflections can block the detector
-          module from running deep queries. Use the <strong>Flash Toggle (Zap Icon)</strong> on the camera
-          overlay to break up reflections or change the physical angle of the packaging.
+          module from running deep queries. Use the <strong>Flash Toggle (Zap Icon)</strong> on the
+          camera overlay to break up reflections or change the physical angle of the packaging.
         </li>
         <li>
-          <strong>Defective Box Prints:</strong> Factory ink print heads can occasionally suffer line
-          dropouts. The application utilizes an automatic 4-phase background Morphological Vertical Stitching
-          filter matrix to reconnect broken blocks inside the worker pipe.
+          <strong>Defective Box Prints:</strong> Factory ink print heads can occasionally suffer
+          line dropouts. The application utilizes an automatic 4-phase background Morphological
+          Vertical Stitching filter matrix to reconnect broken blocks inside the worker pipe.
         </li>
       </ul>
     </section>

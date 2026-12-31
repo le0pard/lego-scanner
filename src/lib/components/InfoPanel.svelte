@@ -32,8 +32,8 @@
 
     <p class="text-sm leading-relaxed text-text-muted">
       Locate the bottom flap of any blind LEGO Minifigure mystery box. Next to the standard linear
-      barcode, you will see a tiny square <strong>Data Matrix</strong> code. Align this square code within
-      the camera frame or upload a snapshot to decode its signatures instantly.
+      barcode, you will see a tiny square <strong>Data Matrix</strong> code. Align this square code
+      within the camera frame or upload a snapshot to decode its signatures instantly.
     </p>
 
     <div

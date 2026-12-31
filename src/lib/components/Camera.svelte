@@ -412,7 +412,12 @@
     <div
       class="absolute inset-0 flex h-full w-full items-center justify-center overflow-hidden bg-neutral-900"
     >
-      <video bind:this={videoElement} autoplay playsinline muted class="h-full w-full object-cover"
+      <video
+        bind:this={videoElement}
+        autoplay
+        playsinline
+        muted
+        class="h-full w-full object-cover"
       ></video>
       <div
         class="pointer-events-none absolute z-10 h-2/3 w-2/3 rounded-xl border-3 border-dashed border-primary shadow-[0_0_0_100vmax_rgba(0,0,0,0.5)]"
