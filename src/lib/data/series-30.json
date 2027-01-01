@@ -9,6 +9,7 @@
       "imagePath": "/assets/minifigures/series-30/cyber-samurai.jpg",
       "identifiers": [
         { "code": "6652344", "factory": "S", "year": "6" },
+        { "code": "6648406", "factory": "S", "year": "6" },
         { "code": "6652391", "factory": "R", "year": "6" }
       ]
     },
@@ -18,6 +19,7 @@
       "imagePath": "/assets/minifigures/series-30/spring-elf.jpg",
       "identifiers": [
         { "code": "6652345", "factory": "S", "year": "6" },
+        { "code": "6648407", "factory": "S", "year": "6" },
         { "code": "6652392", "factory": "R", "year": "6" }
       ]
     },
@@ -27,6 +29,7 @@
       "imagePath": "/assets/minifigures/series-30/champion-knight.jpg",
       "identifiers": [
         { "code": "6652346", "factory": "S", "year": "6" },
+        { "code": "6648408", "factory": "S", "year": "6" },
         { "code": "6652393", "factory": "R", "year": "6" }
       ]
     },
@@ -36,6 +39,7 @@
       "imagePath": "/assets/minifigures/series-30/neo-drifter.jpg",
       "identifiers": [
         { "code": "6652347", "factory": "S", "year": "6" },
+        { "code": "6648409", "factory": "S", "year": "6" },
         { "code": "6652394", "factory": "R", "year": "6" }
       ]
     },
@@ -45,6 +49,7 @@
       "imagePath": "/assets/minifigures/series-30/gondola-fan.jpg",
       "identifiers": [
         { "code": "6652348", "factory": "S", "year": "6" },
+        { "code": "6648410", "factory": "S", "year": "6" },
         { "code": "6652395", "factory": "R", "year": "6" }
       ]
     },
@@ -54,6 +59,7 @@
       "imagePath": "/assets/minifigures/series-30/teddy-bear-fan.jpg",
       "identifiers": [
         { "code": "6652349", "factory": "S", "year": "6" },
+        { "code": "6648411", "factory": "S", "year": "6" },
         { "code": "6652396", "factory": "R", "year": "6" }
       ]
     },
@@ -63,6 +69,7 @@
       "imagePath": "/assets/minifigures/series-30/kaiju-crab-monster.jpg",
       "identifiers": [
         { "code": "6652350", "factory": "S", "year": "6" },
+        { "code": "6648412", "factory": "S", "year": "6" },
         { "code": "6652397", "factory": "R", "year": "6" }
       ]
     },
@@ -72,6 +79,7 @@
       "imagePath": "/assets/minifigures/series-30/florist.jpg",
       "identifiers": [
         { "code": "6652351", "factory": "S", "year": "6" },
+        { "code": "6648413", "factory": "S", "year": "6" },
         { "code": "6652398", "factory": "R", "year": "6" }
       ]
     },
@@ -81,6 +89,7 @@
       "imagePath": "/assets/minifigures/series-30/gameshow-host.jpg",
       "identifiers": [
         { "code": "6652352", "factory": "S", "year": "6" },
+        { "code": "6648414", "factory": "S", "year": "6" },
         { "code": "6652399", "factory": "R", "year": "6" }
       ]
     },
@@ -90,6 +99,7 @@
       "imagePath": "/assets/minifigures/series-30/spa-customer.jpg",
       "identifiers": [
         { "code": "6652353", "factory": "S", "year": "6" },
+        { "code": "6648415", "factory": "S", "year": "6" },
         { "code": "6652400", "factory": "R", "year": "6" }
       ]
     },
@@ -99,6 +109,7 @@
       "imagePath": "/assets/minifigures/series-30/treehouse-defender.jpg",
       "identifiers": [
         { "code": "6652354", "factory": "S", "year": "6" },
+        { "code": "6648416", "factory": "S", "year": "6" },
         { "code": "6652401", "factory": "R", "year": "6" }
       ]
     },
@@ -108,6 +119,7 @@
       "imagePath": "/assets/minifigures/series-30/dog-agility-trainer.jpg",
       "identifiers": [
         { "code": "6652355", "factory": "S", "year": "6" },
+        { "code": "6648417", "factory": "S", "year": "6" },
         { "code": "6652402", "factory": "R", "year": "6" }
       ]
     }
